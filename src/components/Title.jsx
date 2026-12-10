@@ -1,16 +1,11 @@
-import { useState } from "react";
 import clsx from "clsx";
 
-export default function Title() {
+export default function Title({onclick}) {
 
-    const [isTitleShown, setIsTitleShown] = useState(true)
-    function showTitle(){
-        setIsTitleShown(false)
-    }
   return (
-    <section className={clsx('title-screen', {'hidden':!isTitleShown})}>
+    <section>
       <h1>Quizzical</h1>
-      <button onClick={showTitle} className="start-quiz">Start Quiz</button>
+      <button onClick={onclick} className="start-quiz">Start Quiz</button>
     </section>
   );
 }
