@@ -9,7 +9,7 @@ export default function App() {
         setIsTitleShown(false)
     }
   return (
-    <main>
+    <main className="app-container">
       {isTitleShown ? <Title onclick={showTitle}/> : <Quiz />}
     </main>
   );

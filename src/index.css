@@ -2,31 +2,114 @@ body {
   margin: 0;
   padding: 0;
   font-family: "Inter", sans-serif;
+  background-color: #f2f6ff;
 }
 
 button {
   font-family: "Inter", sans-serif;
+  cursor:pointer;
+}
+h1{
+  font-size:3rem;
 }
 
-.title-screen {
-  height: 100vh;
+button.btn-submit, button.start-quiz{
+  width:100%;
+  padding:10px 0;
+  border-radius:20px;
+  border:1px solid #fff;
+  background-color:#4d5b9e;
+  color:#fff;
+  font-weight:700;
+  font-size:1.5rem;
+  box-shadow:2px 2px 2px darkgray;
+}
+
+button.start-quiz{
+  widtH:300px;
+}
+
+.app-container {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  height: 100vh;
 }
 
-.start-quiz {
+.title-screen {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.question{
+margin-bottom:30px;}
+
+div.answers {
+  display: flex;
+  flex-direction: row;
+  gap: 13px;
+  align-items: baseline;
+}
+
+div.answers input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+div.answers label {
   cursor: pointer;
+  border: 1px solid #4d5b9e;
+  color: #4d5b9e;
+  background-color: #f2f6ff;
+  border-radius: 10px;
+  padding: 5px 20px;
+  font-weight: 600;
+}
+
+div.answers input[type="radio"]:checked + label {
   background-color: #4d5b9e;
   color: #fff;
-  height: 52px;
-  width: 193px;
-  border: 1px solid #000;
-  border-radius: 4px;
-  stroke: #000;
+  border: 1px solid #fff;
 }
 
-.hidden{
-  display:none;
+div.answers label.correct{
+  background-color:#94D7A2;
+  color:#4d5b9e;
+}
+
+div.answers label.incorrect{
+  background-color:#F8BCBC;
+  color:#4d5b9e;
+}
+
+div.answers label.opac{
+  opacity: .5;
+}
+
+button.btn-play-again{
+  width:65%;
+  padding:10px 0;
+  border-radius:20px;
+  border:1px solid #fff;
+  background-color:#4d5b9e;
+  color:#fff;
+  font-weight:700;
+  font-size:1.5rem;
+  box-shadow:2px 2px 2px darkgray;
+}
+
+section.results{
+  display:flex;
+  flex-direction:row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+span.check-answers{
+  font-size:1.5rem;
+  font-weight:700;
 }
